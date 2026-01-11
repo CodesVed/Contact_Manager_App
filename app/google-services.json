@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "845291429082",
+    "firebase_url": "https://contact-manager-200-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "contact-manager-200",
+    "storage_bucket": "contact-manager-200.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845291429082:android:6798634958a9c9e34719e3",
+        "android_client_info": {
+          "package_name": "com.example.contactmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_Z13HAfpLxfMs5Okv8zMzA9g_sfcVULs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

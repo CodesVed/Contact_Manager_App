@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Contact Manager</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="contact_name"><i>Name</i></string>
+    <string name="phone_number"><i>Phone Number</i></string>
+    <string name="contact_email"><i>Email</i></string>
+    <string name="signin_prompt">Already have an account? Sign In</string>
+</resources>
